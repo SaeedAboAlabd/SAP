@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&display=swap');
+
+
+.aref-ruqaa-regular {
+  font-family: "Aref Ruqaa", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.aref-ruqaa-bold {
+  font-family: "Aref Ruqaa", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.ibm-plex-sans-arabic-thin {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-extralight {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-light {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-regular {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-medium {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-semibold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-bold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.playwrite-ar-guides-regular {
+  font-family: "Playwrite AR Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.sap-arabic {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 3rem;
+  font-family: 'Aref Ruqaa', serif;
+}
+
+.sap-english {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 3rem;
+  font-weight: 300;
+}
+
+.grades {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.sign-in {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #333;
+  padding: 15px 0;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+}
+
+.nav-links a {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00bcd4;
+}
+
+.legend {
+  text-align: center;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 1.5rem;
+}
+
+.registration {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.input {
+  margin-right: 20px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+#unnum {
+  width: 150px;
+}
+
+.fieldset {
+  margin-top: 20px;
+  margin-bottom: 20 px;
+  padding-bottom: 20px;
+}
+
+.buttons {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#button {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 1rem;
+}
+
+.done {
+  background-color: green;
+}
+
+.nodone {
+  background-color: red;
+}
+
+.grades {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+.table {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 10px;
+}
+
+.pro {
+  background-color: yellow;
+  font-weight: 500;
+}
+
+.video {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.map {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+#map {
+  width: 60%;
+  padding: 20px;
+  margin: 20px;
+}
+
+.mustalah {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 10px;
+}
+
+.dt {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 10px;
+  margin: 10px;
+  font-size: 1.5rem;
+}
+
+.dd {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.player-text {
+  text-align: center;
+  margin-top: 50px;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+.player {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px; 
+}
+
+.buttons a {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.buttons a :hover {
+  color: blue;
+}
+
+
+.button {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 1rem;
+}
+
+.photo {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.aboutunpar {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.footer {
+  background-color: #333;
+}
+.footer p {
+  color: aliceblue;
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>سجل الدخول</title>
+    <link rel="stylesheet" href="../style.css">
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="grades.html" class="grades">درجات الطلاب</a>
+            <a href="../index.html" class="sign-in" target="_blank">الصفحة الرئيسية</a>
+            <a href="../admin/dashboard.html" class="sign-in" target="_blank">لوحة تحكم المسؤول</a>
+        </div>
+    </nav>
+</head>
+<main>
+    <h1 class="sap-arabic">تسجيل الحساب الجامعي ..</h1>
+    <h2 class="sap-english">Registration</h2>
+</main>
+<body>
+    <section class="registration">
+        <form method="post" action="../index.html" target="_blank">
+            <fieldset class="fieldset">
+                <legend class="legend">المعلومات الشخصية</legend>
+                <label for="firstname">الاسم الأول</label>
+                <input class="input" type="text" id="firstname" required>
+                <label for="surname">النسبة</label>
+                <input class="input" type="text" id="surname" required>
+                <div>
+                    <label for="birthdate">تاريخ الميلاد</label>
+                    <input class="input" type="date" id="birthdate" required>
+                </div>
+                <div class="country">
+                    <label for="country">مكان الولادة</label>
+                    <select class="input" name="country" id="country" required>
+                        <optgroup label="دول عربية">
+                            <option value="963" selected>سوريا</option>
+                            <option value="964">العراق</option>
+                            <option value="20">مصر</option>
+                        </optgroup>
+                        <optgroup label="دول ليست عربية">
+                            <option value="90">تركيا</option>
+                            <option value="30">اليونان</option>
+                            <option value="1">الولايات المتحدة</option>
+                            <option value="352">لوكسومبورغ</option>
+                        </optgroup>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset class="fieldset" >
+                <legend class="legend">المعلومات الجامعية</legend>
+                <div>
+                    <label for="untypeinput">في أي فروع الجامعة تدرس ؟ :</label>
+                    <input class="input" id="untypeinput" list="untype">
+                    <datalist id="untype">
+                        <option value="فرع إدلب"></option>
+                        <option value="فرع دمشق"></option>
+                        <option value="فرع القاهرة"></option>
+                        <option value="فرع اسطنبول"></option>
+                        <option value="فرع شيكاغو"></option>
+                    </datalist>
+                </div>
+                <div>
+                    <label for="unmaajor">ما تخصصك الجامعي ؟ :</label>
+                    <select class="input" name="unmajor" id="unmajor">
+                        <optgroup label="الهندسات">
+                            <option value="معلوماتية" selected>معلوماتية</option> 
+                            <option value="مدنية">مدنية</option>
+                            <option value="ميكترونكس">ميكترونكس</option>
+                            <option value="بترول">بترول</option>
+                        </optgroup>
+                        <optgroup label="طب">
+                            <option value="بشري">بشري</option>
+                            <option value="بيطري">بيطري</option>
+                            <option value="صيدلة">صيدلة</option>
+                        </optgroup>
+                        <optgroup label="فروع أخرى">
+                            <option value="شريعة و حقوق">شريعة و حقوق</option>
+                            <option value="إدارة واقتصاد">إدارة واقتصاد</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div>
+                    <label for="year">السنة الدراسية</label>
+                    <input type="number" id="year" class="input" min="1" max="6">
+                </div>
+                <div>
+                    <label for="cvinput">ارفع ملف الـ CV الخاص بك</label>
+                    <input  class="input" type="file" id="cvinput">
+                </div>
+                <div>
+                    <label for="color">اختر لون الهوية :</label>
+                    <input class="input" type="color" id="color">
+                </div>
+            </fieldset>
+            <fieldset class="fieldset">
+                <legend class="legend">معلومات حسابك على المنصة</legend>
+                <div>
+                    <label for="username">اسم المستخدم</label>
+                    <input class="input" type="text" id="username" required>
+                </div>
+                <div>
+                    <label for="password">كلمة السر</label>
+                    <input class="input" type="password" id="password" required minlength="8" maxlength="20" placeholder="اجعل الكلمة صعبة ..">
+                </div>
+                <div>
+                    <label for="unnum">أدخل رقمك الجامعي :</label>
+                    <input type="number" class="input" id="unnum" required min="1000" max="9999" placeholder="الرقم مكون من أربع خانات ..">
+                </div>
+            </fieldset>
+            <div class="buttons">
+                <input class="input" id="button" type="submit" value="أرسل البيانات">
+                <input class="input" id="button" type="reset" value="إخلاء كل الحقول">
+            </div>
+        </form>
+    </section>
+</body>
+<footer class="footer">
+    <p class="aboutunpar">&copy; Programmed By AboAlAbd</p>
+</footer>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول البيانات</title>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="../index.html" class="grades" >الصفحة الرئيسية</a>
+            <a href="../students/grades.html" class="grades" >درجات الطلاب</a>
+            <a href="../admin/inventory.html" class="sign-in">جدول البيانات</a>
+        </div>
+    </nav>
+    <script>
+            function checkAuth() {
+                // 1. تحديد نوع الدخول (هل هو Refresh؟) باستخدام المعيار الحديث
+                const navEntries = performance.getEntriesByType('navigation')[0];
+                const isRefresh = navEntries && navEntries.type === 'reload';
+
+                // 2. التحقق: إذا كان "تحديث" وكان قد سجل دخوله مسبقاً في هذه الجلسة، لا تطلب البيانات
+                if (isRefresh && sessionStorage.getItem("isLoggedIn") === "true") {
+                    return;
+                }
+
+                // 3. في أي حالة أخرى (دخول من زر، رابط، أو أول مرة)، اطلب البيانات
+                let user = prompt("يرجى إدخال اسم المستخدم (Admin):");
+                let pass = prompt("يرجى إدخال كلمة المرور:");
+
+                if (user === "admin" && pass === "123") {
+                    // حفظ حالة الدخول في الجلسة الحالية فقط
+                    sessionStorage.setItem("isLoggedIn", "true");
+                    alert("تم تسجيل الدخول بنجاح");
+                } else {
+                    alert("خطأ في البيانات! سيتم إعادتك للرئيسية.");
+                    window.location.href = "../index.html";
+                }
+            }
+
+            // تشغيل التحقق فوراً عند تحميل الصفحة
+            checkAuth();
+        </script>
+</head>
+<main>
+    <h1 class="sap-arabic">جدول البيانات</h1>
+    <h2 class="sap-english">Data Table</h2>
+</main>
+<body>
+    <section class="grades">
+        <div class="table">
+            <table border="1" cellpadding="10px">
+                <thead>
+                    <tr>
+                        <th>الاسم الأول</th>
+                        <th>النسبة</th>
+                        <th>مكان الولادة</th>
+                        <th>الرقم الجامعي</th>
+                        <th>فرع الجامعة</th>
+                        <th>التخصص الجامعي</th>
+                        <th>السنة الدراسية</th>
+                        <th>تسليم السيرة الذاتية</th>
+                        <th>اسم المستخدم</th>
+                        <th>كلمة المرور</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>محمد</td>
+                        <td>محسن</td>
+                        <td>سوريا</td>
+                        <td>1829</td>
+                        <td>إدلب</td>
+                        <td>معلوماتية</td>
+                        <td>2</td>
+                        <td class="done">سلمها</td>
+                        <td>mhmd112</td>
+                        <td>mhhh1445</td>
+                    </tr>
+                    <tr>
+                        <td>أحمد</td>
+                        <td>علي</td>
+                        <td>مصر</td>
+                        <td>2250</td>
+                        <td>القاهرة</td>
+                        <td>ميكترونكس</td>
+                        <td>3</td>
+                        <td class="done">سلمها</td>
+                        <td>ahmadali</td>
+                        <td>12344321</td>
+                    </tr>
+                    <tr>
+                        <td>عبد القادر</td>
+                        <td>أرمنازي</td>
+                        <td>سوريا</td>
+                        <td>2341</td>
+                        <td>إدلب</td>
+                        <td>حقوق</td>
+                        <td>1</td>
+                        <td class="nodone">لم يسلمها</td>
+                        <td>abdo1332</td>
+                        <td>armanazi2001</td>
+                    </tr>
+                    <tr>
+                        <td>مهند</td>
+                        <td>العلي</td>
+                        <td>تركيا</td>
+                        <td>1222</td>
+                        <td>اسطنبول</td>
+                        <td>اقتصاد</td>
+                        <td>1</td>
+                        <td class="done">سلمها</td>
+                        <td>mhndali1234</td>
+                        <td>mhndali1234</td>
+                    </tr>
+                    <tr>
+                        <td>عمران</td>
+                        <td>الشرع</td>
+                        <td>سوريا</td>
+                        <td>9876</td>
+                        <td>دمشق</td>
+                        <td>طب بيطري</td>
+                        <td>3</td>
+                        <td class="done">سلمها</td>
+                        <td>alshara111</td>
+                        <td>12222344</td>
+                    </tr>
+                    <tr>
+                        <td>عمر</td>
+                        <td>المحمد</td>
+                        <td>الولايات المتحدة</td>
+                        <td>2276</td>
+                        <td>شيكاغو</td>
+                        <td>طب بشري</td>
+                        <td>5</td>
+                        <td class="nodone">لم يسلمها</td>
+                        <td>omaromar</td>
+                        <td>omar1234</td>
+                    </tr>
+                    <tr>
+                        <td>إلياس</td>
+                        <td>شيخ خلف</td>
+                        <td>مصر</td>
+                        <td>3244</td>
+                        <td>القاهرة</td>
+                        <td>بترول</td>
+                        <td>1</td>
+                        <td class="done">سلمها</td>
+                        <td>ilyaaaas</td>
+                        <td>yassss12334</td>
+                    </tr>
+                    <tr>
+                        <td>محسن</td>
+                        <td>العمر</td>
+                        <td>العراق</td>
+                        <td>5648</td>
+                        <td>إدلب</td>
+                        <td>شريعة</td>
+                        <td>3</td>
+                        <td class="done">سلمها</td>
+                        <td>muhsinsinsin</td>
+                        <td>sinmuhsin1234</td>
+                    </tr>
+                    <tr>
+                        <td>علي</td>
+                        <td>البكري</td>
+                        <td>سوريا</td>
+                        <td>5586</td>
+                        <td>إدلب</td>
+                        <td>معلوماتية</td>
+                        <td>3</td>
+                        <td class="done">سلمها</td>
+                        <td>aliali</td>
+                        <td>bakri5543</td>
+                    </tr>
+                    <tr>
+                        <td>عبدالله</td>
+                        <td>الفؤاد</td>
+                        <td>مصر</td>
+                        <td>9457</td>
+                        <td>القاهرة</td>
+                        <td>طب بشري</td>
+                        <td>4</td>
+                        <td class="done">سلمها</td>
+                        <td>abofuad</td>
+                        <td>abdoooooooo12</td>
+                    </tr>
+
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="11">ملاحظة : هذه البيانات خاصة بالطلاب العرب فقط .......</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </section>
+</body>
+<footer class="footer">
+    <p class="aboutunpar">&copy; Programmed By AboAlAbd</p>
+</footer>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="../index.html" class="grades" >الصفحة الرئيسية</a>
+            <a href="../students/grades.html" class="grades" >درجات الطلاب</a>
+            <a href="../admin/inventory.html" class="sign-in">جدول البيانات</a>
+        </div>
+    </nav>
+    <script>
+            function checkAuth() {
+                // 1. تحديد نوع الدخول (هل هو Refresh؟) باستخدام المعيار الحديث
+                const navEntries = performance.getEntriesByType('navigation')[0];
+                const isRefresh = navEntries && navEntries.type === 'reload';
+
+                // 2. التحقق: إذا كان "تحديث" وكان قد سجل دخوله مسبقاً في هذه الجلسة، لا تطلب البيانات
+                if (isRefresh && sessionStorage.getItem("isLoggedIn") === "true") {
+                    return;
+                }
+
+                // 3. في أي حالة أخرى (دخول من زر، رابط، أو أول مرة)، اطلب البيانات
+                let user = prompt("يرجى إدخال اسم المستخدم (Admin):");
+                let pass = prompt("يرجى إدخال كلمة المرور:");
+
+                if (user === "admin" && pass === "123") {
+                    // حفظ حالة الدخول في الجلسة الحالية فقط
+                    sessionStorage.setItem("isLoggedIn", "true");
+                    alert("تم تسجيل الدخول بنجاح");
+                } else {
+                    alert("خطأ في البيانات! سيتم إعادتك للرئيسية.");
+                    window.location.href = "../index.html";
+                }
+            }
+
+            // تشغيل التحقق فوراً عند تحميل الصفحة
+            checkAuth();
+        </script>
+</head>
+<main>
+    <h1 class="sap-arabic">لوحة التحكم</h1>
+    <h2 class="sap-english">DashBoard</h2>
+</main>
+<body>
+    <section>
+        <div class="video">
+            <video src="../media/SLampzMsnvH4NGL0KNMS+7LxA9qXUY5k.mp4" controls autoplay></video>
+        </div>
+    </section>
+
+    <section>
+        <h1 class="sap-arabic">مكان الجامعة - فرع دمشق </h1>
+        <div class="map">
+            <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3326.6448938900885!2d36.285558874788485!3d33.51061494613726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518e73351b783c3%3A0x81aba1f4d3154d23!2sDamascus%20University!5e0!3m2!1sen!2s!4v1778096026570!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <section>
+        <h1 class="sap-arabic">أهم المصطلحات</h1>
+        <div class="mustalah"> 
+            <dl>
+                <dt class="dt"><b><mark>جامعة</mark></b></dt>
+                <dd class="dd"> مؤسسة تعليمية عليا تضم عدة كليات وتمنح درجات علمية متنوعة (بكالوريوس، ماجستير، دكتوراه).</dd>
+                <dt class="dt"><b><mark>كلية</mark></b></dt>
+                <dd class="dd">جزء من الجامعة يختص بمجال تعليمي محدد، مثل كلية الهندسة أو الطب.</dd>
+                <dt class="dt"><b><mark>قسم</mark></b></dt>
+                <dd class="dd">وحدة أصغر داخل الكلية تركز على تخصص دقيق (مثال: قسم الهندسة المدنية داخل كلية الهندسة).</dd>
+                <dt class="dt"><b><mark>بكالوريوس،</mark></b></dt>
+                <dd class="dd"> الدرجة الجامعية الأولى التي يحصل عليها الطالب بعد إنهاء دراسته الجامعية (غالباً 3-5 سنوات).</dd>
+                <dt class="dt"><b><mark>دبلوم</mark></b></dt>
+                <dd class="dd"> شهادة دراسية في تخصص محدد، عادة ما تكون مدتها أقصر من البكالوريوس.</dd>
+                <dt class="dt"><b><mark>دراسات عليتا</mark></b></dt>
+                <dd class="dd"> برامج دراسية تأتي بعد مرحلة البكالوريوس (ماجستير أو دكتوراه).</dd>
+            </dl>
+        </div>
+    
+    </section>
+</body>
+<footer class="footer">
+    <p class="aboutunpar">&copy; Programmed By AboAlAbd</p>
+</footer>
+</html>
